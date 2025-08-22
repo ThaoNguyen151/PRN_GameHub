@@ -1,0 +1,917 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\upload.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\upload.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\playergamelist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\playergamelist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\gameuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\gameuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\igameuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\igameuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\gamemediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\gamemediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\igamemediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\igamemediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\dtos\\gamemediauploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\gamemediauploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\cloudinarytestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\cloudinarytestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\playergamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\playergamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\models\\gamemedium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\models\\gamemedium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\config\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\config\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\models\\gamefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\models\\gamefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\gamefilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\gamefilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\igamefilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\igamefilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\dtos\\gamefileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\gamefileuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\models\\gamecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\models\\gamecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\bll\\dtos\\gamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C4D49E-A999-422C-AC67-7D40A253390C}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\gamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\gamedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\gamedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\pages\\game\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\hubs\\gamehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\hubs\\gamehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\gamehub_tranphamthaonguyen_se180486_3w\\gamehub_tranphamthaonguyen_se180486_3w.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{67796904-7718-4455-9AD8-42167E4ED75A}|GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj|solutionrelative:gamehub_tranphamthaonguyen_se180486_3w\\gamehub_tranphamthaonguyen_se180486_3w.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|d:\\fpt\\ki 7\\prn222_hoclai\\lab\\gamehub_tranphamthaonguyen_se180486_3w_project\\dal\\models\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C5B043-DE44-443F-A509-A0C993E880EC}|DAL\\DAL.csproj|solutionrelative:dal\\models\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 263,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Upload.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:39:02.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameUploadService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\GameUploadService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\GameUploadService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\GameUploadService.cs",
+              "RelativeToolTip": "BLL\\Services\\GameUploadService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:38:01.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerGameList.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIA5wBsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T08:46:39.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Program.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Program.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Program.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Program.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAHAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:54:38.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Upload.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Upload.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T10:38:48.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\appsettings.json",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\appsettings.json",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\appsettings.json",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T17:47:34.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:27:30.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IGameUploadService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\IGameUploadService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\IGameUploadService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\IGameUploadService.cs",
+              "RelativeToolTip": "BLL\\Services\\IGameUploadService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAnwA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:37:43.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\GameService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\GameService.cs",
+              "RelativeToolTip": "BLL\\Services\\GameService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwC0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:06:54.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameMediaRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\GameMediaRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\GameMediaRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\GameMediaRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\GameMediaRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:34:29.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGameMediaRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IGameMediaRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\IGameMediaRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IGameMediaRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\IGameMediaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:33:44.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameMediaUploadDto.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\GameMediaUploadDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dtos\\GameMediaUploadDto.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\GameMediaUploadDto.cs",
+              "RelativeToolTip": "BLL\\Dtos\\GameMediaUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:51:33.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IGameService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\IGameService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\IGameService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\IGameService.cs",
+              "RelativeToolTip": "BLL\\Services\\IGameService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:06:36.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T06:31:17.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:07:33.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CloudinaryTestService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\CloudinaryTestService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\CloudinaryTestService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\CloudinaryTestService.cs",
+              "RelativeToolTip": "BLL\\Services\\CloudinaryTestService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:34:18.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerGameList.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\PlayerGameList.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T08:46:30.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GameMedium.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\GameMedium.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\GameMedium.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\GameMedium.cs",
+              "RelativeToolTip": "DAL\\Models\\GameMedium.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:21:27.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dtos\\RegisterDto.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "BLL\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T09:27:48.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dtos\\LoginDto.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "BLL\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:28:28.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CloudinarySettings.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Config\\CloudinarySettings.cs",
+              "RelativeDocumentMoniker": "BLL\\Config\\CloudinarySettings.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Config\\CloudinarySettings.cs",
+              "RelativeToolTip": "BLL\\Config\\CloudinarySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:01:11.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameFile.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\GameFile.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\GameFile.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\GameFile.cs",
+              "RelativeToolTip": "DAL\\Models\\GameFile.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:42:20.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GameFileRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\GameFileRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\GameFileRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\GameFileRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\GameFileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:35:01.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IGameFileRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IGameFileRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\IGameFileRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IGameFileRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\IGameFileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T10:34:05.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T17:41:41.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\IAccountService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\IAccountService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\IAccountService.cs",
+              "RelativeToolTip": "BLL\\Services\\IAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:29:29.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GameFileUploadDto.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\GameFileUploadDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dtos\\GameFileUploadDto.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\GameFileUploadDto.cs",
+              "RelativeToolTip": "BLL\\Dtos\\GameFileUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:51:54.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IGameRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IGameRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\IGameRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IGameRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\IGameRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:05:03.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GameRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\GameRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\GameRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\GameRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\GameRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:05:22.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\IAccountRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\IAccountRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:27:16.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:32:34.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T06:31:06.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GameCategory.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\GameCategory.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\GameCategory.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\GameCategory.cs",
+              "RelativeToolTip": "DAL\\Models\\GameCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:41:53.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T09:28:23.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T17:46:48.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\AccountRepository.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:27:41.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwBsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T09:28:29.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AccountService.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Services\\AccountService.cs",
+              "RelativeToolTip": "BLL\\Services\\AccountService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:29:59.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GameDto.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\GameDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dtos\\GameDto.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\BLL\\Dtos\\GameDto.cs",
+              "RelativeToolTip": "BLL\\Dtos\\GameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:03:33.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GameDbContext.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\GameDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\GameDbContext.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\GameDbContext.cs",
+              "RelativeToolTip": "DAL\\GameDbContext.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAiwPQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:21:46.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T07:28:06.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Edit.cshtml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwGkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:28:25.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T07:30:32.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Detail.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Detail.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:30:49.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T07:31:40.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:31:43.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Pages\\Game\\Create.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T07:27:15.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GameHub.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Hubs\\GameHub.cs",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Hubs\\GameHub.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\Hubs\\GameHub.cs",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\Hubs\\GameHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:24:51.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GameHub_TranPhamThaoNguyen_SE180486_3W.csproj",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj",
+              "RelativeDocumentMoniker": "GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj",
+              "RelativeToolTip": "GameHub_TranPhamThaoNguyen_SE180486_3W\\GameHub_TranPhamThaoNguyen_SE180486_3W.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T17:41:48.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Developer.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\Developer.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Developer.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\Developer.cs",
+              "RelativeToolTip": "DAL\\Models\\Developer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:42:12.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\Game.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Game.cs",
+              "ToolTip": "D:\\FPT\\Ki 7\\PRN222_Hoclai\\Lab\\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\\DAL\\Models\\Game.cs",
+              "RelativeToolTip": "DAL\\Models\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:40:39.648Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

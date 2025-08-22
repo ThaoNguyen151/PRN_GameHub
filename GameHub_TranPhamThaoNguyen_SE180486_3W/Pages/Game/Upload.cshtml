@@ -1,0 +1,142 @@
+﻿@page
+@model GameHub_TranPhamThaoNguyen_SE180486_3W.Pages.Game.UploadModel
+@{
+    ViewData["Title"] = "Upload Game Media";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="mb-0">Upload Game Media - DEBUG VERSION</h2>
+                </div>
+                <div class="card-body">
+                    @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                    {
+                        <div class="alert alert-danger" role="alert">
+                            ❌ @Model.ErrorMessage
+                        </div>
+                    }
+
+                    @if (TempData["SuccessMessage"] != null)
+                    {
+                        <div class="alert alert-success" role="alert">
+                            ✅ @TempData["SuccessMessage"]
+                        </div>
+                    }
+
+                    <form method="post" enctype="multipart/form-data" id="uploadForm">
+
+                        <div class="mb-3">
+                            <label for="GameId" class="form-label">Game ID *</label>
+                            <input name="GameId" id="GameId" class="form-control" type="number" min="1" value="@Model.GameId" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="MediaType" class="form-label">Media Type *</label>
+                            <select name="MediaType" id="MediaType" class="form-select">
+                                <option value="image" selected="@(Model.MediaType == "image")">Image (JPEG, PNG, GIF, WebP)</option>
+                                <option value="file" selected="@(Model.MediaType == "file")">Game File (ZIP, RAR, EXE, etc.)</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="UploadFile" class="form-label">Choose File *</label>
+                            <input name="UploadFile" id="UploadFile" type="file" class="form-control"
+                                   accept="image/*,.zip,.rar,.exe,.apk,.dmg" required />
+                            <div class="form-text">
+                                Maximum file size: 50MB
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <button type="submit" class="btn btn-primary btn-lg" id="uploadBtn">
+                                <span class="spinner-border spinner-border-sm d-none" id="uploadSpinner"></span>
+                                Upload File
+                            </button>
+                            <a href="/Games" class="btn btn-secondary btn-lg ms-2">Cancel</a>
+                        </div>
+                    </form>
+
+                    @if (!string.IsNullOrEmpty(Model.UploadResultUrl))
+                    {
+                        <div class="alert alert-success mt-4">
+                            <h5 class="alert-heading">✅ Upload Successful!</h5>
+                            <hr>
+                            <p class="mb-1"><strong>File URL:</strong></p>
+                            <div class="input-group">
+                                <input type="text" class="form-control" value="@Model.UploadResultUrl" readonly />
+                                <button class="btn btn-outline-secondary" type="button" onclick="copyToClipboard(this)">
+                                    Copy
+                                </button>
+                            </div>
+                        </div>
+                    }
+
+                    <!-- Debug Info -->
+                    <div class="mt-4 p-3 bg-light border rounded">
+                        <h6>Debug Info:</h6>
+                        <p><strong>Model GameId:</strong> @Model.GameId</p>
+                        <p><strong>Model MediaType:</strong> @Model.MediaType</p>
+                        <p><strong>Form Action:</strong> <span id="formAction"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    console.log('=== PAGE LOADED ===');
+    console.log('Current URL:', window.location.href);
+    console.log('Form element:', document.getElementById('uploadForm'));
+
+    // Show form action
+    const form = document.getElementById('uploadForm');
+    document.getElementById('formAction').textContent = form.action || 'Default (current page)';
+
+    // File selection logging
+    document.getElementById('UploadFile').addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            console.log('=== FILE SELECTED ===');
+            console.log('File Name:', file.name);
+            console.log('File Size:', file.size, 'bytes');
+            console.log('File Type:', file.type);
+        }
+    });
+
+    // Form submission logging
+    document.getElementById('uploadForm').addEventListener('submit', function(e) {
+        console.log('=== FORM SUBMIT EVENT ===');
+        console.log('Form action:', this.action);
+        console.log('Form method:', this.method);
+        console.log('Form enctype:', this.enctype);
+
+        const formData = new FormData(this);
+        console.log('=== FORM DATA ===');
+        for (let [key, value] of formData.entries()) {
+            if (value instanceof File) {
+                console.log(`${key}:`, `File - ${value.name} (${value.size} bytes)`);
+            } else {
+                console.log(`${key}:`, value);
+            }
+        }
+
+        const spinner = document.getElementById('uploadSpinner');
+        const btn = document.getElementById('uploadBtn');
+        spinner.classList.remove('d-none');
+        btn.disabled = true;
+
+        console.log('✅ Form submitting...');
+    });
+
+    function copyToClipboard(btn) {
+        const input = btn.previousElementSibling;
+        input.select();
+        navigator.clipboard.writeText(input.value);
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 2000);
+    }
+</script>

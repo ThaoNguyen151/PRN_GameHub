@@ -1,0 +1,30 @@
+@page
+@model GameHub_TranPhamThaoNguyen_SE180486_3W.Pages.Game.PlayerGameListModel
+@{
+    ViewData["Title"] = "My Games";
+}
+
+<div class="container mt-4">
+    <h2>My Purchased Games</h2>
+
+    @if (Model.PlayerGames.Any()) {
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Game</th>
+                    <th>Purchase Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var playerGame in Model.PlayerGames) {
+                    <tr>
+                        <td>@playerGame.Game.Title</td>
+                        <td>@playerGame.PurchaseDate</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    } else {
+        <p>You have not purchased any games yet.</p>
+    }
+</div>

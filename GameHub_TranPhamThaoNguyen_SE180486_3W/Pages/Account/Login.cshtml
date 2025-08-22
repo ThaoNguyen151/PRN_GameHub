@@ -1,0 +1,26 @@
+﻿@page "/Login"
+@model GameHub_TranPhamThaoNguyen_SE180486_3W.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Login page";
+}
+<h2>Login</h2>
+
+<form method="post" class="mt-4">
+    <div class="mb-3">
+        <label asp-for="Input.Email" class="form-label"></label>
+        <input asp-for="Input.Email" class="form-control" />
+        <span asp-validation-for="Input.Email" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.PasswordHash" class="form-label"></label>
+        <input asp-for="Input.PasswordHash" type="password" class="form-control" />
+        <span asp-validation-for="Input.PasswordHash" class="text-danger"></span>
+    </div>
+    <div class="text-danger mb-3">@Model.ErrorMessage</div>
+    <button type="submit" class="btn btn-primary">Log in</button>
+    <a asp-page="/Account/Register" class="btn btn-secondary">Don't have an account? Register</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

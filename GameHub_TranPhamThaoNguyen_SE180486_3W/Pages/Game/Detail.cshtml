@@ -1,0 +1,30 @@
+﻿@page
+@model GameHub_TranPhamThaoNguyen_SE180486_3W.Pages.Game.DetailModel
+@{
+    ViewData["Title"] = "Game Details";
+}
+
+<h2>Game Details</h2>
+
+@if (Model.Game != null)
+{
+    <table class="table table-striped">
+        <tr><th>ID</th>           <td>@Model.Game.GameId</td></tr>
+        <tr><th>Title</th>        <td>@Model.Game.Title</td></tr>
+        <tr><th>Description</th>  <td>@Model.Game.Description</td></tr>
+        <tr><th>Developer</th>    <td>@Model.Game.Developer?.DeveloperName</td></tr>
+        <tr><th>Category</th>     <td>@Model.Game.Category?.CategoryName</td></tr>
+        <tr><th>Price</th>        <td>@Model.Game.Price</td></tr>
+        <tr><th>Release Date</th> <td>@Model.Game.ReleaseDate?.ToShortDateString()</td></tr>
+        <tr><th>Age Rating</th>   <td>@Model.Game.AgeRating</td></tr>
+        <tr><th>Game Size</th>    <td>@Model.Game.GameSize</td></tr>
+        <tr><th>Version</th>      <td>@Model.Game.Version</td></tr>
+        <tr><th>Active</th>       <td>@(Model.Game.IsActive == true ? "Yes" : "No")</td></tr>
+    </table>
+}
+else
+{
+    <p>Game not found.</p>
+}
+
+<a asp-page="./Index" class="btn btn-secondary">Back to List</a>

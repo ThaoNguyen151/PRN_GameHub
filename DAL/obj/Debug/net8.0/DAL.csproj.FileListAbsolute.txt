@@ -1,0 +1,14 @@
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\bin\Debug\net8.0\DAL.dll
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\bin\Debug\net8.0\DAL.pdb
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.dll
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.pdb
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+D:\FPT\Ki 7\PRN222_Hoclai\Lab\GameHub_TranPhamThaoNguyen_SE180486_3W_Project\DAL\obj\Debug\net8.0\ref\DAL.dll
